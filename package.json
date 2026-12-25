@@ -1,0 +1,20 @@
+{
+  "name": "doctor-appointment-system",
+  "version": "1.0.0",
+  "description": "Doctor Appointment Management System, built from the ER diagram on Node.js and MySQL",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check setup.js && node --check src/db.js && node --check src/mockDb.js && node --check src/errors.js && node --check src/security.js && node --check src/validate.js && node --check src/routes/appointments.js && node --check src/routes/departments.js && node --check src/routes/doctors.js && node --check src/routes/patients.js && node --check src/routes/payments.js && node --check src/routes/prescriptions.js",
+    "lint": "node --check server.js && node --check setup.js && node --check src/db.js && node --check src/mockDb.js && node --check src/errors.js && node --check src/security.js && node --check src/validate.js && node --check src/routes/appointments.js && node --check src/routes/departments.js && node --check src/routes/doctors.js && node --check src/routes/patients.js && node --check src/routes/payments.js && node --check src/routes/prescriptions.js",
+    "setup": "node setup.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.0.1",
+    "mysql2": "^3.11.0"
+  }
+}
